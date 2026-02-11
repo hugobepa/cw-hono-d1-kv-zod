@@ -1,0 +1,49 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "cw-hono-d1-kv-zod",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-02-10",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"vars": {
+		"MY_VAR": "my-variable",
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "kv-zod-d1",
+			"database_id": "ce3cfa24-6219-4536-8502-3a43c5d01527",
+		},
+	],
+	"kv_namespaces": [
+		{
+			"binding": "KV_STORE",
+			"id": "af0985a1305a48c1921b120d29dd17af",
+		},
+		{
+			"binding": "APP_CONFIG",
+			"id": "e04fd1f7368e448786d697c0cff27829"
+		},
+	],
+	// "r2_buckets": [
+	//   {
+	//     "binding": "MY_BUCKET",
+	//     "bucket_name": "my-bucket"
+	//   }
+	// ],
+	// "d1_databases": [
+	//   {
+	//     "binding": "MY_DB",
+	//     "database_name": "my-database",
+	//     "database_id": ""
+	//   }
+	// ],
+	// "ai": {
+	//   "binding": "AI"
+	// },
+	// "observability": {
+	//   "enabled": true,
+	//   "head_sampling_rate": 1
+	// }
+}
